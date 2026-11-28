@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PulseCleaner PC — تحميل مجاني من PCOptimizer Studio</title>
+<meta name="description" content="حمّل PulseCleaner PC مجاناً من PCOptimizer Studio مع التحقق من سلامة الملف عبر SHA-256.">
+<style>
+body{font-family:Tahoma,Arial,sans-serif;background:#09090b;color:#f4f4f5;margin:0;padding:32px 16px}
+.wrap{max-width:780px;margin:0 auto;background:#121216;border:1px solid rgba(212,175,55,0.3);border-radius:18px;padding:28px}
+h1{color:#ebc344;margin:0 0 10px}
+p{color:#a1a1aa;line-height:1.8}
+.btn{display:inline-block;margin:16px 0;padding:12px 24px;border-radius:10px;background:linear-gradient(135deg,#d4af37,#ebc344);color:#111;font-weight:bold;text-decoration:none}
+.box{background:#0c0c0f;border:1px dashed rgba(212,175,55,0.35);border-radius:10px;padding:12px;word-break:break-all;color:#ebc344;font-size:13px}
+footer{margin-top:20px;color:#a1a1aa;font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>PulseCleaner PC</h1>
+<p>أداة مجانية من <strong>PCOptimizer Studio</strong> لتنظيف وتحسين أداء النظام مع إمكانية التحقق من سلامة الملف عبر SHA-256.</p>
+<a class="btn" id="dl" href="#">تحميل مجاني الآن</a>
+<p id="ver">الإصدار 1.0.0 — مجاني بالكامل</p>
+<div class="box"><strong>SHA-256:</strong> <span id="sha">جاري التحميل...</span></div>
+<footer id="cp">Copyright 2026 PCOptimizer Studio. All rights reserved.</footer>
+</div>
+<script>
+fetch("config.json").then(r=>r.json()).then(c=>{
+document.getElementById("dl").href=c.download_url;
+document.getElementById("dl").textContent="تحميل "+c.app_name+" ("+c.price_label+")";
+document.getElementById("ver").textContent="الإصدار "+c.version+" — "+c.price_label;
+document.getElementById("sha").textContent=c.sha256;
+document.getElementById("cp").textContent=c.copyright+" — يُمنع إعادة التوزيع أو التعديل دون إذن.";
+});
+</script>
+</body>
+</html>

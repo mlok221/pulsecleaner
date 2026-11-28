@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mlok221.github.io/pulsecleaner/sitemap.xml
