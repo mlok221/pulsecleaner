@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PulseCleaner PC — تحميل مجاني من PCOptimizer Studio</title>
-  <meta name="description" content="أداة مجانية من PCOptimizer Studio لتنظيف الملفات المؤقتة، تفريغ ذاكرة التخزين المؤقت لكرت الشاشة، وتحسين أداء النظام والألعاب." />
+  <title>PCOptimizer Studio — متجر أدوات تحسين وتنظيف النظام</title>
+  <meta name="description" content="متجر PCOptimizer Studio الرسمي لأدوات تنظيف وتحسين أداء أجهزة Windows والألعاب." />
   <style>
     :root {
       --bg-main: #09090b;
@@ -39,7 +39,7 @@
 
     .container {
       width: 100%;
-      max-width: 820px;
+      max-width: 900px;
       margin: 0 auto;
       background-color: #12110e;
       border: 1px solid rgba(245, 196, 49, 0.28);
@@ -48,27 +48,76 @@
       box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75);
     }
 
-    .hero-bar {
+    .store-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
+      gap: 16px;
       flex-wrap: wrap;
-      padding-bottom: 24px;
+      padding-bottom: 22px;
       border-bottom: 1px solid rgba(245, 196, 49, 0.16);
+      margin-bottom: 24px;
     }
 
-    .brand-group {
+    .store-title {
+      font-size: 1.8rem;
+      font-weight: 800;
+      color: #f5c431;
+      line-height: 1.25;
+    }
+
+    .store-subtitle {
+      color: #b4b0a3;
+      font-size: 0.95rem;
+      margin-top: 4px;
+    }
+
+    .badge {
+      background-color: #19160f;
+      color: #f5c431;
+      border: 1px solid rgba(245, 196, 49, 0.28);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+    }
+
+    .section-heading {
+      font-size: 1.2rem;
+      color: #f5c431;
+      margin-bottom: 14px;
+    }
+
+    .programs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .program-card {
+      background-color: #19160f;
+      border: 1px solid rgba(245, 196, 49, 0.22);
+      border-radius: 16px;
+      padding: 20px;
       display: flex;
-      align-items: center;
+      flex-direction: column;
+      justify-content: space-between;
       gap: 16px;
     }
 
+    .program-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 10px;
+    }
+
     .logo-frame {
-      width: 76px;
-      height: 76px;
-      border-radius: 16px;
-      background-color: #19160f;
+      width: 58px;
+      height: 58px;
+      border-radius: 14px;
+      background-color: #12110e;
       border: 1px solid rgba(245, 196, 49, 0.28);
       display: flex;
       align-items: center;
@@ -76,20 +125,23 @@
       flex-shrink: 0;
     }
 
-    .brand-title {
-      font-size: 1.75rem;
+    .program-name {
+      font-size: 1.15rem;
       font-weight: 800;
       color: #f5c431;
-      line-height: 1.25;
     }
 
-    .brand-subtitle {
-      font-size: 0.95rem;
+    .program-version {
+      font-size: 0.82rem;
       color: #b4b0a3;
-      margin-top: 4px;
     }
 
-    .download-btn {
+    .program-desc {
+      color: #f4f4f5;
+      font-size: 0.92rem;
+    }
+
+    .open-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -97,82 +149,14 @@
       color: #111111;
       text-decoration: none;
       font-weight: 800;
-      font-size: 1rem;
-      padding: 14px 24px;
+      font-size: 0.95rem;
+      padding: 12px 18px;
       border-radius: 12px;
-      white-space: nowrap;
+      width: 100%;
     }
 
-    .download-btn:hover {
+    .open-btn:hover {
       background-color: #ffd44d;
-    }
-
-    .service-section {
-      margin-top: 24px;
-    }
-
-    .service-section h2 {
-      font-size: 1.2rem;
-      color: #f5c431;
-      margin-bottom: 10px;
-    }
-
-    .service-section p {
-      color: #f4f4f5;
-      font-size: 0.98rem;
-      margin-bottom: 18px;
-    }
-
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 12px;
-      margin-bottom: 22px;
-    }
-
-    .feature-card {
-      background-color: #19160f;
-      border: 1px solid rgba(245, 196, 49, 0.16);
-      border-radius: 12px;
-      padding: 14px 16px;
-    }
-
-    .feature-card strong {
-      display: block;
-      color: #f5c431;
-      font-size: 0.96rem;
-      margin-bottom: 4px;
-    }
-
-    .feature-card span {
-      color: #b4b0a3;
-      font-size: 0.88rem;
-      display: block;
-    }
-
-    .meta-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-      font-size: 0.9rem;
-      color: #b4b0a3;
-      margin-bottom: 14px;
-    }
-
-    .hash-box {
-      background-color: #19160f;
-      border: 1px solid rgba(245, 196, 49, 0.28);
-      border-radius: 10px;
-      padding: 12px 14px;
-      font-family: Consolas, monospace;
-      font-size: 0.88rem;
-      color: #f5c431;
-      text-align: left;
-      direction: ltr;
-      overflow-x: auto;
-      margin-bottom: 18px;
     }
 
     footer {
@@ -183,24 +167,9 @@
       text-align: center;
     }
 
-    @media (max-width: 720px) {
-      .features-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
     @media (max-width: 640px) {
       .container {
         padding: 22px 18px;
-      }
-
-      .hero-bar {
-        flex-direction: column;
-        align-items: stretch;
-      }
-
-      .download-btn {
-        width: 100%;
       }
     }
   </style>
@@ -208,56 +177,37 @@
 <body>
   <div class="page-wrapper">
     <main class="container">
-      <header class="hero-bar">
-        <div class="brand-group">
-          <div class="logo-frame">
-            <svg width="42" height="42" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <path d="M12 2L4 5.5V11.5C4 16.8 7.4 21.6 12 23C16.6 21.6 20 16.8 20 11.5V5.5L12 2Z" stroke="#f5c431" stroke-width="1.8" stroke-linejoin="round"/>
-              <path d="M7.5 12.5H10L11.5 9L13.5 15L15 12.5H16.5" stroke="#f5c431" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <div>
-            <h1 class="brand-title">PulseCleaner PC</h1>
-            <p class="brand-subtitle">أداة مجانية من PCOptimizer Studio لتنظيف وتحسين أداء النظام</p>
-          </div>
+      <header class="store-header">
+        <div>
+          <h1 class="store-title">PCOptimizer Studio</h1>
+          <p class="store-subtitle">متجر الأدوات والبرامج لتحسين أداء النظام وتنظيف الملفات</p>
         </div>
-
-        <a
-          class="download-btn"
-          href="https://github.com/mlok221/pulsecleaner/releases/download/v1.0.0/PCOptimizer_Golden_v1.0.zip"
-        >
-          تحميل PulseCleaner PC (مجاني بالكامل)
-        </a>
+        <span class="badge">قائمة البرامج المتاحة</span>
       </header>
 
-      <section class="service-section">
-        <h2>عن البرنامج وخدمته</h2>
-        <p>
-          <strong>PulseCleaner PC</strong> هي أداة خفيفة وسريعة صُممت لمساعدة مستخدمي Windows على التخلص من الملفات المؤقتة المتراكمة، وتفريغ ذاكرة التخزين المؤقت لكرت الشاشة، وتحسين استجابة النظام وتقليل التقطيع أثناء الاستخدام اليومي والألعاب.
-        </p>
-
-        <div class="features-grid">
-          <div class="feature-card">
-            <strong>تنظيف الملفات المؤقتة</strong>
-            <span>إزالة بقايا الملفات المؤقتة والمخلفات غير الضرورية لاستعادة المساحة وتقليل البطء.</span>
-          </div>
-          <div class="feature-card">
-            <strong>تفريغ كاش كرت الشاشة</strong>
-            <span>تحديث ذاكرة التخزين المؤقت للرسوميات للمساعدة في استقرار الأداء وتجربة أكثر سلاسة.</span>
-          </div>
-          <div class="feature-card">
-            <strong>تحسين الذاكرة والسرعة</strong>
-            <span>تحرير الموارد المستهلكة بسرعة ووضوح دون تعقيد أو إعدادات مرهقة.</span>
-          </div>
-        </div>
-
-        <div class="meta-row">
-          <span>الإصدار 1.0.0 — مجاني بالكامل</span>
-          <span>إمكانية التحقق من سلامة الملف عبر SHA-256</span>
-        </div>
-
-        <div class="hash-box">
-          SHA-256: 935bc9d334d377c0b52d8...
+      <section>
+        <h2 class="section-heading">البرامج</h2>
+        <div class="programs-grid">
+          <article class="program-card">
+            <div>
+              <div class="program-top">
+                <div class="logo-frame">
+                  <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M12 2L4 5.5V11.5C4 16.8 7.4 21.6 12 23C16.6 21.6 20 16.8 20 11.5V5.5L12 2Z" stroke="#f5c431" stroke-width="1.8" stroke-linejoin="round"/>
+                    <path d="M7.5 12.5H10L11.5 9L13.5 15L15 12.5H16.5" stroke="#f5c431" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </div>
+                <div>
+                  <div class="program-name">PulseCleaner PC</div>
+                  <div class="program-version">الإصدار 1.0.0 • مجاني</div>
+                </div>
+              </div>
+              <p class="program-desc">
+                أداة لتنظيف الملفات المؤقتة، تفريغ كاش كرت الشاشة، وتحسين سرعة واستجابة Windows والألعاب.
+              </p>
+            </div>
+            <a class="open-btn" href="pulsecleaner.html">دخول صفحة البرنامج</a>
+          </article>
         </div>
       </section>
 
